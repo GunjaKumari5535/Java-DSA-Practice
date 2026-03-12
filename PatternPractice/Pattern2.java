@@ -1,3 +1,9 @@
+/*55555
+4444
+333
+22
+1 */
+
 package PatternPractice;
 
 public class Pattern2 {
